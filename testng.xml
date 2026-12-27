@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Restful-Booker API Suite">
+    <test name="Restful-Booker API Tests">
+        <classes>
+            <class name="com.mahmodyasser.restfulbooker.tests.AuthTest"/>
+            <class name="com.mahmodyasser.restfulbooker.tests.BookingCrudTest"/>
+            <class name="com.mahmodyasser.restfulbooker.tests.BookingSearchTest"/>
+            <class name="com.mahmodyasser.restfulbooker.tests.BookingAccessTest"/>
+            <class name="com.mahmodyasser.restfulbooker.tests.BookingValidationTest"/>
+        </classes>
+    </test>
+</suite>
